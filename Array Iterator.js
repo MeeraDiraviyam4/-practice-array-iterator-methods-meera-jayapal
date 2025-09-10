@@ -27,3 +27,13 @@ equal to 80. Call this array highScores.
 let scores = [85, 42, 90, 75, 30, 100];
 let highScores = scores.filter(score=> score >= 80);
 console.log(highScores); // The output is [ 85, 90,100 ]
+
+/* Task 4: Finding with find() and findIndex()
+1. Create an array called favoriteFood that contains a list of your favorite dishes. Try to add 5 or 6 elements.
+2. Use find() to locate the first food with more than 4 letters.
+3. Use findIndex( ) to find the index of that fruit.*/
+let favoriteFood = ["Idli", "Briyani", "Sushi", "Chicken Parmesan", "Dosa", "Fish"];
+let firstFood = favoriteFood.find(food=> food.length > 4);
+console.log(firstFood); // The output is Briyani
+let foodIndex = favoriteFood.findIndex(food=> food.length > 4);
+console.log(foodIndex); // The output is 1
